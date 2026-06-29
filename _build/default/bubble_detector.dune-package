@@ -1,4 +1,7 @@
 (lang dune 3.16)
 (name bubble_detector)
-(sections (lib .) (bin ../../bin))
-(files (lib (META dune-package opam)) (bin (bubble_detector)))
+(sections (lib .) (bin ../../bin) (doc ../../doc/bubble_detector))
+(files
+ (lib (META dune-package opam))
+ (bin (bubble_detector))
+ (doc (README.md)))
