@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/bubble_detector/META"
+  "_build/install/default/lib/bubble_detector/dune-package"
+  "_build/install/default/lib/bubble_detector/opam"
+]
+bin: [
+  "_build/install/default/bin/bubble_detector"
+]

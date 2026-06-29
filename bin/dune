@@ -1,0 +1,4 @@
+(executable
+ (public_name bubble_detector)
+ (name main)
+ (libraries bubble_detector))
