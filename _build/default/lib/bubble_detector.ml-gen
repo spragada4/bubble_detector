@@ -2,3 +2,6 @@
 
 (** @canonical Bubble_detector.Bubble *)
 module Bubble = Bubble_detector__Bubble
+
+(** @canonical Bubble_detector.Csv_reader *)
+module Csv_reader = Bubble_detector__Csv_reader
